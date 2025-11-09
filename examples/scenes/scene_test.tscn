@@ -12,7 +12,7 @@
 [ext_resource type="Script" path="res://addons/time-of-day/src/sky/celestials/tod_sun.gd" id="9_r27e8"]
 [ext_resource type="Script" path="res://addons/time-of-day/src/sky/celestials/tod_moon.gd" id="10_e7lwf"]
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_vjp3v"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_rlvl3"]
 shader = ExtResource("1_t6756")
 shader_parameter/tod_sun_direction = null
 shader_parameter/tod_sun_disk_color = null
@@ -70,7 +70,7 @@ shader_parameter/tod_stars_field_texture = ExtResource("5_gyk4y")
 shader_parameter/tod_clouds_noise_tex = ExtResource("3_2gegb")
 
 [sub_resource type="Sky" id="Sky_6cw6f"]
-sky_material = SubResource("ShaderMaterial_vjp3v")
+sky_material = SubResource("ShaderMaterial_rlvl3")
 process_mode = 3
 
 [sub_resource type="Environment" id="Environment_o8uwd"]
@@ -160,19 +160,19 @@ material = SubResource("Resource_hjtqi")
 enviro_container = NodePath("../WorldEnvironment")
 
 [node name="TOD_Sun" type="DirectionalLight3D" parent="."]
-transform = Transform3D(0, -0.95191, 0.306377, -0.822398, 0.174301, 0.541554, -0.568912, -0.251964, -0.782849, 0.306377, 0.541554, -0.782849)
-light_color = Color(1, 0.791059, 0.693822, 1)
+transform = Transform3D(0, -0.982577, -0.185855, -0.823538, -0.105428, 0.557378, -0.567262, 0.153058, -0.809189, -0.185855, 0.557378, -0.809189)
+light_color = Color(1, 0.800418, 0.707983, 1)
 shadow_enabled = true
 script = ExtResource("9_r27e8")
 transform_type = 0
 mie_anisotropy = 0.81184
 lighting_color_gradient = SubResource("Gradient_qmum6")
 lighting_energy_curve = SubResource("Curve_sy4qq")
-altitude = 57.2105
-azimuth = 158.627
+altitude = 56.1253
+azimuth = 192.935
 
 [node name="TOD_Moon" type="DirectionalLight3D" parent="."]
-transform = Transform3D(0, -0.469339, -0.883018, -0.272858, 0.849512, -0.451529, 0.962054, 0.240939, -0.128063, -0.883018, -0.451529, -0.128063)
+transform = Transform3D(0, -0.671921, -0.740623, 0.295593, 0.707527, -0.641896, 0.955314, -0.218923, 0.198615, -0.740623, -0.641896, 0.198615)
 light_color = Color(0.54, 0.7, 0.9, 1)
 light_energy = 0.0
 script = ExtResource("10_e7lwf")
@@ -183,8 +183,8 @@ mie_color = Color(0.165, 0.533, 1, 1)
 mie_intensity = 0.5
 lighting_color = Color(0.54, 0.7, 0.9, 1)
 lighting_energy = 0.3
-altitude = 116.842
-azimuth = 261.748
+altitude = 129.933
+azimuth = 285.012
 
 [node name="Spheres" type="Node3D" parent="."]
 
@@ -208,7 +208,7 @@ transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0.4
 [node name="TOD_Manager" type="Node" parent="."]
 script = ExtResource("6_w105k")
 sky_path = NodePath("../TOD_Sky")
-timeline = 9.874
+timeline = 11.783
 day = 1
 month = 4
 year = 1990
