@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b1erb2naenr07"
-path="res://.godot/imported/sun.svg-97008e293752588cebe49c86bce65883.ctex"
+uid="uid://djvgjjf4milkl"
+path="res://.godot/imported/Sun.svg-851db48b55ad7a1add8dd61740177a74.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://addons/time-of-day/icons/sun.svg"
-dest_files=["res://.godot/imported/sun.svg-97008e293752588cebe49c86bce65883.ctex"]
+source_file="res://addons/jc.time-of-day/icons/Sun.svg"
+dest_files=["res://.godot/imported/Sun.svg-851db48b55ad7a1add8dd61740177a74.ctex"]
 
 [params]
 
