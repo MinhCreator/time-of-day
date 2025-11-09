@@ -1,56 +1,60 @@
 [gd_scene load_steps=23 format=3 uid="uid://3jyrdo145b1v"]
 
-[ext_resource type="Shader" path="res://addons/time-of-day/src/sky/shaders/tod_standard_sky.gdshader" id="1_t6756"]
+[ext_resource type="Shader" uid="uid://dcgotylyob2gg" path="res://addons/time-of-day/src/sky/shaders/tod_standard_sky.gdshader" id="1_t6756"]
 [ext_resource type="Texture2D" uid="uid://cvqafkrcfb246" path="res://addons/time-of-day/content/textures/third-party/textures/milky-way/Milkyway.jpg" id="2_av6w8"]
 [ext_resource type="Texture2D" uid="uid://cevgu4xr0h0p4" path="res://addons/time-of-day/content/resources/default_noise_clouds.tres" id="3_2gegb"]
 [ext_resource type="Texture2D" uid="uid://bg0ltx4f5n1qx" path="res://addons/time-of-day/content/textures/third-party/textures/moon-map/MoonMap.png" id="4_5q2dt"]
 [ext_resource type="Texture2D" uid="uid://bvyqf03kl2e61" path="res://addons/time-of-day/content/textures/third-party/textures/milky-way/StarField.jpg" id="5_gyk4y"]
-[ext_resource type="Script" path="res://addons/time-of-day/src/time-of-day/tod_manager.gd" id="6_w105k"]
-[ext_resource type="Script" path="res://addons/time-of-day/src/sky/tod_sky.gd" id="7_dblke"]
-[ext_resource type="Script" path="res://addons/time-of-day/src/sky/material/standard/tod_standard_material.gd" id="8_2fheb"]
+[ext_resource type="Script" uid="uid://mlw61vpjr04b" path="res://addons/time-of-day/src/time-of-day/tod_manager.gd" id="6_w105k"]
+[ext_resource type="Script" uid="uid://cyn2vw6xwhdvt" path="res://addons/time-of-day/src/sky/tod_sky.gd" id="7_dblke"]
+[ext_resource type="Script" uid="uid://bolwag0ks18pu" path="res://addons/time-of-day/src/sky/material/standard/tod_standard_material.gd" id="8_2fheb"]
 [ext_resource type="Gradient" uid="uid://bjuaa8a7wv1x4" path="res://addons/time-of-day/content/resources/default_clouds_gradient.tres" id="8_mlxua"]
-[ext_resource type="Script" path="res://addons/time-of-day/src/sky/celestials/tod_sun.gd" id="9_r27e8"]
-[ext_resource type="Script" path="res://addons/time-of-day/src/sky/celestials/tod_moon.gd" id="10_e7lwf"]
+[ext_resource type="Script" uid="uid://sok44ps1pqek" path="res://addons/time-of-day/src/sky/celestials/tod_sun.gd" id="9_r27e8"]
+[ext_resource type="Script" uid="uid://cdjn32mganrho" path="res://addons/time-of-day/src/sky/celestials/tod_moon.gd" id="10_e7lwf"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_wlpiw"]
 shader = ExtResource("1_t6756")
-shader_parameter/tod_sun_direction = null
-shader_parameter/tod_sun_disk_color = null
-shader_parameter/tod_sun_disk_intensity = null
-shader_parameter/tod_sun_disk_size = null
-shader_parameter/tod_moon_direction = null
-shader_parameter/tod_moon_color = null
-shader_parameter/tod_moon_intensity = null
-shader_parameter/tod_moon_size = null
-shader_parameter/tod_moon_matrix = null
-shader_parameter/tod_enable_night_scatter = null
-shader_parameter/tod_atm_night_intensity = null
-shader_parameter/tod_apply_debanding = null
-shader_parameter/tod_exposure = null
-shader_parameter/tod_tonemap_level = null
-shader_parameter/tod_horizon_level = null
-shader_parameter/tod_atm_sunE = null
-shader_parameter/tod_atm_darkness = null
-shader_parameter/tod_atm_thickness = null
-shader_parameter/tod_atm_rayleigh_level = null
-shader_parameter/tod_atm_tint = null
-shader_parameter/tod_atm_night_tint = null
-shader_parameter/tod_atm_beta_ray = null
-shader_parameter/tod_atm_beta_mie = null
-shader_parameter/tod_atm_sun_mie_tint = null
-shader_parameter/tod_atm_sun_mie_intensity = null
-shader_parameter/tod_atm_sun_partial_mie_phase = null
-shader_parameter/tod_atm_moon_mie_tint = null
-shader_parameter/tod_atm_moon_mie_intensity = null
-shader_parameter/tod_atm_moon_partial_mie_phase = null
-shader_parameter/tod_atm_ground_color = null
-shader_parameter/tod_sun_uMuS = null
-shader_parameter/tod_background_color = null
-shader_parameter/tod_stars_field_color = null
-shader_parameter/tod_stars_field_intensity = null
-shader_parameter/tod_stars_scintillation = null
-shader_parameter/tod_stars_scintillation_speed = null
-shader_parameter/tod_deep_space_matrix = null
+shader_parameter/tod_sun_direction = Vector3(0, 0, 0)
+shader_parameter/tod_sun_disk_color = Color(0, 0, 0, 1)
+shader_parameter/tod_sun_disk_intensity = 0.0
+shader_parameter/tod_sun_disk_size = 0.0
+shader_parameter/tod_moon_direction = Vector3(0, 0, 0)
+shader_parameter/tod_moon_color = Color(0, 0, 0, 1)
+shader_parameter/tod_moon_intensity = 0.0
+shader_parameter/tod_moon_size = 0.0
+shader_parameter/tod_moon_texture = ExtResource("4_5q2dt")
+shader_parameter/tod_moon_matrix = Basis(1, 0, 0, 0, 1, 0, 0, 0, 1)
+shader_parameter/tod_enable_night_scatter = false
+shader_parameter/tod_atm_night_intensity = 0.0
+shader_parameter/tod_apply_debanding = false
+shader_parameter/tod_exposure = 0.0
+shader_parameter/tod_tonemap_level = 0.0
+shader_parameter/tod_horizon_level = 0.0
+shader_parameter/tod_atm_sunE = 0.0
+shader_parameter/tod_atm_darkness = 0.0
+shader_parameter/tod_atm_thickness = 0.0
+shader_parameter/tod_atm_rayleigh_level = 0.0
+shader_parameter/tod_atm_tint = Color(0, 0, 0, 1)
+shader_parameter/tod_atm_night_tint = Color(0, 0, 0, 1)
+shader_parameter/tod_atm_beta_ray = Vector3(0, 0, 0)
+shader_parameter/tod_atm_beta_mie = Vector3(0, 0, 0)
+shader_parameter/tod_atm_sun_mie_tint = Color(0, 0, 0, 1)
+shader_parameter/tod_atm_sun_mie_intensity = 0.0
+shader_parameter/tod_atm_sun_partial_mie_phase = Vector3(0, 0, 0)
+shader_parameter/tod_atm_moon_mie_tint = Color(0, 0, 0, 1)
+shader_parameter/tod_atm_moon_mie_intensity = 0.0
+shader_parameter/tod_atm_moon_partial_mie_phase = Vector3(0, 0, 0)
+shader_parameter/tod_atm_ground_color = Color(0, 0, 0, 1)
+shader_parameter/tod_sun_uMuS = 0.0
+shader_parameter/tod_background_texture = ExtResource("2_av6w8")
+shader_parameter/tod_background_color = Color(0, 0, 0, 1)
+shader_parameter/tod_stars_field_texture = ExtResource("5_gyk4y")
+shader_parameter/tod_stars_field_color = Color(0, 0, 0, 1)
+shader_parameter/tod_stars_field_intensity = 0.0
+shader_parameter/tod_stars_scintillation = 0.0
+shader_parameter/tod_stars_scintillation_speed = 0.0
+shader_parameter/tod_deep_space_matrix = Basis(1, 0, 0, 0, 1, 0, 0, 0, 1)
+shader_parameter/tod_clouds_noise_tex = ExtResource("3_2gegb")
 shader_parameter/tod_clouds_noise_freq = 3.0
 shader_parameter/tod_clouds_smooth = 0.05
 shader_parameter/tod_clouds_size = 0.5
@@ -59,15 +63,11 @@ shader_parameter/tod_clouds_coverage = 0.7
 shader_parameter/tod_clouds_absorption = 1.0
 shader_parameter/tod_clouds_thickness = 0.7
 shader_parameter/tod_clouds_intensity = 1.0
-shader_parameter/tod_clouds_color = null
-shader_parameter/tod_clouds_night_color = null
-shader_parameter/tod_clouds_offset = null
-shader_parameter/tod_clouds_offset_speed = null
-shader_parameter/tod_clouds_samples = null
-shader_parameter/tod_moon_texture = ExtResource("4_5q2dt")
-shader_parameter/tod_background_texture = ExtResource("2_av6w8")
-shader_parameter/tod_stars_field_texture = ExtResource("5_gyk4y")
-shader_parameter/tod_clouds_noise_tex = ExtResource("3_2gegb")
+shader_parameter/tod_clouds_color = Color(0, 0, 0, 1)
+shader_parameter/tod_clouds_night_color = Color(0, 0, 0, 1)
+shader_parameter/tod_clouds_offset = Vector3(0, 0, 0)
+shader_parameter/tod_clouds_offset_speed = 0.0
+shader_parameter/tod_clouds_samples = 0
 
 [sub_resource type="Sky" id="Sky_6cw6f"]
 sky_material = SubResource("ShaderMaterial_wlpiw")
